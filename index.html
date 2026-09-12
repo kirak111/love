@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Felices 2 meses ❤️</title>
+
+    <link rel="stylesheet" href="k2.css">
+</head>
+
+<body>
+
+    <div id="particles"></div>
+
+    <!-- ================= MÚSICA ================= -->
+
+    <audio id="musica1" loop preload="auto">
+        <source src="222.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="musica2" loop preload="auto">
+        <source src="cancion2.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- ================= BOTÓN DE SONIDO ================= -->
+
+    <button
+        id="botonSonido"
+        class="boton-sonido"
+        aria-label="Controlar música"
+    >
+        <span id="iconoSonido">🔇</span>
+        <span id="textoSonido">Activar música</span>
+    </button>
+
+
+    <!-- ================================================= -->
+    <!-- ==================== PÁGINA 1 =================== -->
+    <!-- ================================================= -->
+
+    <section id="portada" class="pagina activa">
+
+        <div class="intro">
+
+            <span class="mini-titulo">
+                PARA TI
+            </span>
+
+            <p>
+                Tengo algo que quiero decirte...
+            </p>
+
+            <h1>
+                Felices 2 meses
+                <span>❤️</span>
+            </h1>
+
+        </div>
+
+
+        <!-- ================= SOBRE ================= -->
+
+        <div
+            class="sobre-wrap"
+            id="sobre"
+            role="button"
+            tabindex="0"
+            aria-label="Abrir carta"
+        >
+
+            <div class="sobre">
+
+                <div class="sobre-cuerpo">
+
+                    <div class="sello">
+                        ♥
+                    </div>
+
+                </div>
+
+
+                <div class="tapa">
+
+                    <div class="triangulo"></div>
+
+                </div>
+
+
+                <!-- ================= CARTA ================= -->
+
+                <div class="carta">
+
+                    <div class="carta-contenido">
+
+                        <span class="carta-linea">
+                            PARA TI
+                        </span>
+
+                        <h2>
+                            Mi amor ❤️
+                        </h2>
+
+                        <p>
+                            Estos dos meses han sido muy especiales para mí.
+                            Cada conversación, cada risa y cada momento juntos
+                            se ha convertido en un recuerdo que quiero guardar.
+                        </p>
+
+                        <p>
+                            Gracias por estar en mi vida y por hacer que estos
+                            días sean tan especiales.
+                        </p>
+
+                        <p>
+                            Espero que esto sea solamente el comienzo de muchos
+                            más momentos, recuerdos y aventuras juntos.
+                        </p>
+
+                        <p class="firma">
+                            Con mucho cariño ❤️
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <p class="abrir-texto">
+            Toca el sobre para abrirlo
+        </p>
+
+
+        <button class="btn" id="btnHistoria">
+            Hay algo más...
+            <span>→</span>
+        </button>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- ==================== PÁGINA 2 =================== -->
+    <!-- ================================================= -->
+
+    <section id="historia" class="pagina">
+
+        <div class="contenido">
+
+            <span class="etiqueta">
+                NUESTRA HISTORIA
+            </span>
+
+            <h2>
+                Todo lo que hemos vivido
+            </h2>
+
+            <p class="descripcion">
+                Dos meses pueden parecer poco tiempo,
+                pero juntos pueden convertirse en recuerdos inolvidables.
+            </p>
+
+
+            <!-- ================= CONTADOR ================= -->
+
+            <div class="contador">
+
+                <div class="contador-item">
+                    <span id="dias">0</span>
+                    <small>DÍAS</small>
+                </div>
+
+                <div class="contador-item">
+                    <span id="horas">00</span>
+                    <small>HORAS</small>
+                </div>
+
+                <div class="contador-item">
+                    <span id="minutos">00</span>
+                    <small>MINUTOS</small>
+                </div>
+
+                <div class="contador-item">
+                    <span id="segundos">00</span>
+                    <small>SEGUNDOS</small>
+                </div>
+
+            </div>
+
+
+            <!-- ================= TIMELINE ================= -->
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+
+                    <div class="timeline-punto"></div>
+
+                    <div>
+
+                        <span>01</span>
+
+                        <h3>
+                            El comienzo
+                        </h3>
+
+                        <p>
+                            El momento en que nuestras historias
+                            comenzaron a cruzarse.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-punto"></div>
+
+                    <div>
+
+                        <span>02</span>
+
+                        <h3>
+                            Nuestros momentos
+                        </h3>
+
+                        <p>
+                            Cada conversación, cada risa y cada pequeño
+                            momento se fue convirtiendo en un recuerdo.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-punto"></div>
+
+                    <div>
+
+                        <span>03</span>
+
+                        <h3>
+                            Primer mes
+                        </h3>
+
+                        <p>
+                            Un mes lleno de momentos,
+                            risas y recuerdos juntos.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="timeline-item">
+
+                    <div class="timeline-punto"></div>
+
+                    <div>
+
+                        <span>04</span>
+
+                        <h3>
+                            Segundo mes
+                        </h3>
+
+                        <p>
+                            Y aquí estamos, celebrando otro capítulo
+                            de nuestra historia. ❤️
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= GALERÍA ================= -->
+
+            <div class="galeria">
+
+                <div class="foto">
+                    <img
+                        src="foto1.jpeg"
+                        alt="Nuestro recuerdo 1"
+                    >
+                </div>
+
+                <div class="foto">
+                    <img
+                        src="foto2.jpeg"
+                        alt="Nuestro recuerdo 2"
+                    >
+                </div>
+
+                <div class="foto">
+                    <img
+                        src="foto3.jpeg"
+                        alt="Nuestro recuerdo 3"
+                    >
+                </div>
+
+                <div class="foto">
+                    <img
+                        src="foto4.jpeg"
+                        alt="Nuestro recuerdo 4"
+                    >
+                </div>
+
+            </div>
+
+
+            <!-- SIGUIENTE -->
+
+            <button class="btn" id="btnFuturo">
+                Esto recién comienza
+                <span>→</span>
+            </button>
+
+
+            <!-- VOLVER -->
+
+            <button
+                class="btn btn-anterior"
+                id="btnVolverPortada"
+            >
+                ← Página anterior
+            </button>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================================================= -->
+    <!-- ==================== PÁGINA 3 =================== -->
+    <!-- ================================================= -->
+
+    <section id="futuro" class="pagina">
+
+        <div class="futuro-contenido">
+
+            <span class="pequeno">
+                2 MESES
+            </span>
+
+
+            <h1>
+                60 días.
+            </h1>
+
+
+            <h2>
+                Y una historia que recién comienza.
+            </h2>
+
+
+            <div class="mensaje-final">
+
+                <p>
+                    Si estos dos meses nos han dejado tantos recuerdos,
+                    solamente puedo imaginar todo lo que todavía
+                    nos queda por vivir.
+                </p>
+
+                <p>
+                    Quiero seguir creando momentos, descubriendo lugares,
+                    riéndonos de cualquier cosa y guardando recuerdos
+                    que podamos mirar una y otra vez.
+                </p>
+
+                <p>
+                    Porque esto no se trata solamente de celebrar
+                    dos meses.
+                </p>
+
+                <p class="destacado">
+                    Se trata de celebrar todo lo que todavía nos queda.
+                </p>
+
+            </div>
+
+
+            <!-- ================= EREN Y MIKASA ================= -->
+
+            <div class="personajes">
+
+                <div class="personaje eren">
+
+                    <img
+                        src="eren.jpeg"
+                        alt="Eren"
+                    >
+
+                </div>
+
+
+                <div class="corazon">
+                    ❤️
+                </div>
+
+
+                <div class="personaje mikasa">
+
+                    <img
+                        src="mikasa.jpeg"
+                        alt="Mikasa"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <h3 class="final">
+                Feliz 2 meses ❤️
+            </h3>
+
+
+            <p class="final-sub">
+                Esto recién comienza.
+            </p>
+
+
+            <!-- VOLVER -->
+
+            <button
+                class="btn btn-anterior"
+                id="btnVolverHistoria"
+            >
+                ← Página anterior
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
